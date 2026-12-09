@@ -6,3 +6,6 @@ src/test/resources/testng.xml
 
 -SQLAssignment
 src/SQLAssignment.txt
+
+-RestAssured 
+src/test/resources/APItestng.xml
