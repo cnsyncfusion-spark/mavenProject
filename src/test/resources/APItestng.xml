@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true"
+          name="/Users/chinmayidhole/Documents/pWork/mavenProject/src/test/java/test/JsonPlaceHolderRestTest.java">
+        <classes>
+            <class name="test.JsonPlaceHolderRestTest">
+                <methods>
+                    <include name="getCall"/>
+                    <include name="postCall"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
