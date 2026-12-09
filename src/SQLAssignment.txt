@@ -1,0 +1,18 @@
+
+Select Salary
+from( Select Salary, dense_rank() over (Order by Salary desc) as ranked
+from Employee ) as rank
+Where ranked = 2;
+
+SELECT Distinct Salary
+From Employee
+Order By Salary desc
+LIMIT 1 Offset 1;
+
+SELECT DISTINCT TOI 1 Salary
+FROM Employee 
+WHERE Salary IN
+(SELECT DISTINCT TOP 2 Salary
+from Employee
+ORDER BY desc Salary)
+ORDER BY asc Salary;
